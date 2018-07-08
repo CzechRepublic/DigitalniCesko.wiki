@@ -1,2 +1,2 @@
-* Co je Digitální Česko (Digitální-Česko):
-
+* [Co je Digitální Česko](https://github.com/CzechRepublic/DigitalniCesko/wiki/Digitáln%C3%AD-Česko)
+* [https://github.com/CzechRepublic/DigitalniCesko/wiki/Digitáln%C3%AD-Česko](https://github.com/CzechRepublic/DigitalniCesko/wiki/Diskutovane-dokumenty)
