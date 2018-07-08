@@ -1,1 +1,2 @@
-Welcome to the DigitalniCesko wiki!
+* Co je Digitální Česko (Digitální-Česko):
+
